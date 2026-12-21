@@ -34,6 +34,6 @@ This collection imports working snapshots into one Git history. The three local 
 | Original folder in `5-Tasks` | Collection folder | Source |
 | --- | --- | --- |
 | `Advanced-Task-Management-API-Task` | [task-management-api](task-management-api) | Local copy based on `4f29ce1` |
-| `e-commerce-system-daftra-task` | [daftra-ecommerce](daftra-ecommerce) | [GitHub source at dbb32a4](https://github.com/mahmoudkhairy159/e-commerce-system-daftra-task/tree/dbb32a451a346537a24330b5012bc6ba3dc79fbd) and the local PDF |
+| `e-commerce-system-daftra-task` | [daftra-ecommerce](daftra-ecommerce) | Original Daftra commit `dbb32a4` and the local PDF |
 | `laravel_real_time_app_task` | [realtime-dashboard](realtime-dashboard) | Local copy based on `47814d9` |
 | `Laravel_TO_Do_Application_Task` | [todo-app](todo-app) | Local copy based on `b3828f8` |
