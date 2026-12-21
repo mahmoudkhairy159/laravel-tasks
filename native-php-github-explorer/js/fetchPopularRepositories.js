@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function() {
     function updateTable(language, creation_date, stars, per_page) {
         // Use AJAX to fetch data from the PHP file with filters
         var xhr = new XMLHttpRequest();
-        xhr.open("GET", "../myTask/api/fetchPopularRepositories.php?language=" + language + "&creation_date=" + creation_date + "&stars=" + stars + "&per_page=" + per_page, true);
+        xhr.open("GET", "api/fetchPopularRepositories.php?language=" + language + "&creation_date=" + creation_date + "&stars=" + stars + "&per_page=" + per_page, true);
         xhr.setRequestHeader("Content-Type", "application/json");
 
         xhr.onreadystatechange = function() {
