@@ -1,0 +1,65 @@
+<?php
+
+return [
+
+    "orders" => [
+        "orders" => "الطلبات",
+        "order" => "طلب",
+        "show" => "عرض الطلبات",
+        "create" => "إنشاء طلب",
+        "update" => "تحديث طلب",
+        "delete" => "حذف طلب",
+        "destroy" => "إلغاء طلب",
+        "created-successfully" => "تم إنشاء الطلب بنجاح",
+        "updated-successfully" => "تم تحديث الطلب بنجاح",
+        "deleted-successfully" => "تم حذف الطلب بنجاح",
+        "cancelled-successfully" => "تم إلغاء الطلب بنجاح",
+        "created-failed" => "فشل في إنشاء الطلب",
+        "updated-failed" => "فشل في تحديث الطلب",
+        "deleted-failed" => "فشل في حذف الطلب",
+        "cancellation-failed" => "فشل في إلغاء الطلب",
+    ],
+
+    "orderProducts" => [
+        "orderProducts" => "منتجات الطلب",
+        "orderProduct" => "منتج الطلب",
+        "show" => "عرض منتجات الطلب",
+        "create" => "إنشاء منتج طلب",
+        "update" => "تحديث منتج الطلب",
+        "delete" => "حذف منتج الطلب",
+        "destroy" => "إتلاف منتج الطلب",
+        "created-successfully" => "تم إنشاء منتج الطلب بنجاح",
+        "updated-successfully" => "تم تحديث منتج الطلب بنجاح",
+        "deleted-successfully" => "تم حذف منتج الطلب بنجاح",
+        "restored-successfully" => "تم استعادة منتج الطلب بنجاح",
+        "created-failed" => "فشل إنشاء منتج الطلب",
+        "updated-failed" => "فشل تحديث منتج الطلب",
+        "deleted-failed" => "فشل حذف منتج الطلب",
+        "restored-failed" => "فشل استعادة منتج الطلب",
+    ],
+
+    "notifications" => [
+        "order_placed" => [
+            "subject" => "طلب جديد - رقم الطلب #:order_id",
+            "greeting" => "مرحباً :admin,",
+            "intro" => "تم إنشاء طلب جديد على منصة التجارة الإلكترونية. يرجى مراجعة التفاصيل أدناه:",
+            "order_details" => "تفاصيل الطلب",
+            "order_id" => "رقم الطلب",
+            "customer" => "العميل",
+            "email" => "البريد الإلكتروني",
+            "amount" => "المبلغ الإجمالي",
+            "status" => "الحالة",
+            "payment_method" => "طريقة الدفع",
+            "date" => "تاريخ الطلب",
+            "order_items" => "عناصر الطلب",
+            "product" => "المنتج",
+            "quantity" => "الكمية",
+            "price" => "السعر",
+            "subtotal" => "المجموع الفرعي",
+            "shipping_address" => "عنوان الشحن",
+            "view_order" => "عرض الطلب",
+            "outro" => "يرجى معالجة هذا الطلب في أقرب وقت ممكن لضمان رضا العميل.",
+        ],
+    ],
+];
+

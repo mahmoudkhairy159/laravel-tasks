@@ -1,0 +1,9 @@
+{
+    "Admin": true,
+    "Category": true,
+    "User": true,
+    "Product": true,
+    "Cart": true,
+    "Shipping": true,
+    "Order": true
+}
